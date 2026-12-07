@@ -351,6 +351,15 @@
     return esMovil() ? `https://wa.me/${tel}?text=${txt}` : `https://web.whatsapp.com/send?phone=${tel}&text=${txt}`;
   }
 
+  // Abre WhatsApp en otra pestaña; si el navegador lo bloquea (navegadores dentro de Instagram o Facebook,
+  // bloqueadores de ventanas), abre WhatsApp en la misma pestaña.
+  function abrirWhatsApp(url) {
+    let w = null;
+    try { w = window.open(url, '_blank'); } catch (_) { w = null; }
+    if (w) { try { w.opener = null; } catch (_) {} }
+    else location.href = url;
+  }
+
   async function resumen() {
     const s = SERVICIOS[estado.servicio], sd = sedeDe(estado.sede);
     await bot('¡Perfecto! Revisa que todo esté bien:');
@@ -368,9 +377,9 @@
       <button type="button" class="as-op">Cambiar algo</button>`;
     const a = caja.querySelector('a');
     a.href = enlaceWhatsApp();
-    a.addEventListener('click', async () => {
-      // primero deja que el enlace abra WhatsApp; si se quita del DOM durante el clic, el navegador cancela la apertura
-      await espera(0);
+    a.addEventListener('click', async e => {
+      e.preventDefault();
+      abrirWhatsApp(a.href);
       quitarOpciones();
       yo('Enviar por WhatsApp');
       ocupado = true;
@@ -380,7 +389,9 @@
       const otra = document.createElement('div');
       otra.className = 'as-opciones';
       otra.innerHTML = `<a class="as-op" target="_blank" rel="noopener">Abrir WhatsApp otra vez</a><button type="button" class="as-op">Agendar otra cita</button>`;
-      otra.querySelector('a').href = enlaceWhatsApp();
+      const otraA = otra.querySelector('a');
+      otraA.href = enlaceWhatsApp();
+      otraA.addEventListener('click', e => { e.preventDefault(); abrirWhatsApp(otraA.href); });
       otra.querySelector('button').addEventListener('click', () => empezar({}));
       hilo.appendChild(otra); bajar();
     });
