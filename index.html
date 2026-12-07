@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martin Vidal · Peluquerías y Estética</title>
+<meta name="description" content="Peluquería, color, barbería, spa de manos y pies, estética y masajes. Una historia de belleza en familia, con 8 sedes en Bogotá y una en Villavicencio.">
+<meta property="og:title" content="Martin Vidal · Peluquerías y Estética">
+<meta property="og:description" content="Una historia de belleza en familia. Agenda tu cita en cualquiera de nuestras sedes.">
+<meta property="og:image" content="img/00-imagen-principal/hero-escritorio-16x9-1200.jpg">
+<meta name="theme-color" content="#00296B">
+<link rel="icon" href="img/marca/icono-32.png" sizes="32x32">
+<link rel="icon" href="img/marca/icono-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/marca/icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#00296B; --azul-2:#0B3B8C; --azul-tinta:#071a3d;
+  --oro:#C29A5B; --oro-claro:#E4CFA6;
+  --tinta:#1d2230; --texto:#3d4250; --gris:#7b8090;
+  --fondo:#F7F6F3; --linea:#E6E1D7; --blanco:#fff;
+  --display:"Libre Caslon Display", Georgia, serif;
+  --serif:"Libre Caslon Text", Georgia, serif;
+  --sans:"Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ancho:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.7;color:var(--texto);background:var(--blanco);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+picture{display:block}
+a{color:inherit;text-decoration:none}
+.contenedor{width:min(var(--ancho),100% - 40px);margin-inline:auto}
+.estrecho{width:min(880px,100% - 40px);margin-inline:auto}
+
+/* ---------- tipografía ---------- */
+.ceja{font-family:var(--serif);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--oro)}
+h1,h2,h3{font-weight:400;color:var(--tinta);line-height:1.2}
+.titulo{font-family:var(--display);font-size:clamp(32px,4.2vw,50px);letter-spacing:-.005em}
+.titulo-sec{font-family:var(--serif);font-size:clamp(28px,3vw,38px)}
+.sub{font-family:var(--serif);font-size:22px}
+.firma{font-family:var(--serif);font-weight:700;font-size:15px;color:var(--oro)}
+.centro{text-align:center}
+
+.ornamento{display:block;width:150px;height:22px;margin:0 auto 26px;color:var(--oro)}
+
+.boton{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:var(--azul);color:#fff;border:1px solid var(--azul);padding:14px 26px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.boton:hover{background:var(--oro);border-color:var(--oro)}
+.boton.borde{background:transparent;color:var(--azul)}
+.boton.borde:hover{background:var(--azul);color:#fff;border-color:var(--azul)}
+.boton svg{width:16px;height:16px;flex:none}
+
+/* ---------- barra superior ---------- */
+.barra{background:var(--azul);color:#dfe6f3;font-size:13px}
+.barra .contenedor{display:flex;justify-content:space-between;align-items:center;height:40px;gap:20px}
+.redes{display:flex;gap:16px}
+.redes a{display:grid;place-items:center;opacity:.85;transition:opacity .2s}
+.redes a:hover{opacity:1}
+.redes svg{width:16px;height:16px;fill:currentColor}
+.barra .datos{display:flex;gap:28px}
+.barra .datos b{font-weight:500;color:#fff}
+
+/* ---------- cabecera ---------- */
+.cabecera{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.cabecera.con-sombra{border-color:var(--linea);box-shadow:0 6px 24px rgba(7,26,61,.06)}
+.cabecera .contenedor{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:96px}
+.menu{display:flex;gap:6px;list-style:none}
+.menu.der{justify-content:flex-end}
+.menu a{display:block;padding:8px 14px;font-size:14px;color:var(--tinta);position:relative}
+.menu a::after{content:"";position:absolute;left:14px;right:14px;bottom:2px;height:1px;background:var(--oro);transform:scaleX(0);transition:transform .25s}
+.menu a:hover::after,.menu a.activo::after{transform:scaleX(1)}
+.menu a.activo{color:var(--azul)}
+.logo img{height:52px;width:auto}
+.cabecera .contenedor>span{display:none}
+.hamburguesa{display:none;background:none;border:0;width:44px;height:44px;justify-self:end;cursor:pointer;color:var(--azul)}
+.hamburguesa svg{width:26px;height:26px}
+.menu-movil{display:none}
+
+/* ---------- portada ---------- */
+.portada{position:relative;background:var(--azul-tinta)}
+.portada img{width:100%;height:min(82vh,860px);object-fit:cover}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,26,61,.55) 0%,rgba(7,26,61,0) 28%,rgba(7,26,61,0) 62%,rgba(7,26,61,.55) 100%);pointer-events:none}
+.portada .rotulo{position:absolute;z-index:2;left:max(20px,calc((100% - var(--ancho))/2));top:26px;color:#fff}
+.portada .rotulo strong{display:block;font-family:var(--serif);font-weight:700;font-size:17px}
+.portada .rotulo span{font-size:13px;opacity:.85}
+.portada .pie{position:absolute;z-index:2;left:0;right:0;bottom:30px;display:flex;justify-content:center}
+.portada .pie .boton{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.6);backdrop-filter:blur(6px)}
+.portada .pie .boton:hover{background:var(--oro);border-color:var(--oro)}
+.linea-oro{height:3px;background:linear-gradient(90deg,var(--azul) 0 50%,var(--oro) 50% 100%)}
+
+/* ---------- secciones ---------- */
+section{padding:96px 0}
+.frase{padding:72px 0 40px}
+.frase .titulo{max-width:900px;margin:0 auto 14px}
+.intro{padding-top:30px}
+.intro .foto-grande{margin-bottom:56px}
+.intro .foto-grande img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.intro .ceja{margin-bottom:8px}
+.intro .titulo-sec{margin-bottom:18px}
+.intro p.lead{max-width:none}
+.dos-col{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin:44px 0 40px}
+.dos-col h3{font-family:var(--serif);font-size:21px;padding-bottom:16px;margin-bottom:18px;position:relative}
+.dos-col h3::after{content:"";position:absolute;left:0;bottom:0;width:90px;height:1px;background:var(--oro)}
+.fondo{background:var(--fondo)}
+
+/* servicios */
+.servicios .encabezado{margin-bottom:56px}
+.grilla-serv{display:grid;grid-template-columns:repeat(2,1fr);gap:56px 44px}
+.serv .marco{overflow:hidden;border-radius:14px;margin-bottom:24px;background:#e9e6df}
+.serv .marco img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+.serv:hover .marco img{transform:scale(1.035)}
+.serv h3{font-family:var(--serif);font-size:24px;margin-bottom:10px}
+.serv p{margin-bottom:22px}
+.serv .cita{font-family:var(--serif);font-style:italic;color:var(--azul)}
+.tambien{margin-top:64px;padding:30px 34px;border:1px solid var(--linea);border-radius:14px;background:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;justify-content:space-between}
+.tambien ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px}
+.tambien li{font-family:var(--serif);font-size:17px;color:var(--tinta);display:flex;align-items:center;gap:10px}
+.tambien li::before{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--oro)}
+.tambien small{color:var(--gris);font-size:14px}
+
+/* pasión */
+.pasion .titulo{max-width:920px;margin:12px auto 0;font-size:clamp(28px,3.4vw,42px)}
+
+/* espacios */
+.mosaico{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px;margin-top:50px}
+.mosaico figure{position:relative;overflow:hidden;border-radius:12px;background:#e9e6df}
+.mosaico figure picture,.mosaico img{width:100%;height:100%;object-fit:cover}
+.mosaico figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-family:var(--serif);font-size:15px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.mosaico .g1{grid-column:span 2;grid-row:span 2}
+.mosaico .g2{grid-row:span 2}
+.mosaico .g3{grid-row:span 2}
+.mosaico .g4{grid-column:span 2}
+.nota-foto{margin-top:18px;font-size:14px;color:var(--gris)}
+
+/* equipo */
+.equipo{background:var(--azul);color:#cfd8ea}
+.equipo .ceja{color:var(--oro-claro)}
+.equipo .titulo-sec{color:#fff;margin-top:8px}
+.equipo .intro-eq{max-width:620px;margin:16px auto 0}
+.fila-equipo{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:54px}
+.persona .marco{overflow:hidden;border-radius:12px;background:#0d3378}
+.persona img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.persona h3{font-family:var(--serif);font-size:18px;color:#fff;margin-top:16px}
+.persona p{font-size:14px;color:var(--oro-claro)}
+
+/* sedes */
+.grilla-sedes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+.sede{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:28px 28px 26px;display:flex;flex-direction:column;transition:border-color .25s,box-shadow .25s,transform .25s}
+.sede:hover{border-color:var(--oro-claro);box-shadow:0 14px 34px rgba(7,26,61,.08);transform:translateY(-2px)}
+.sede .etiquetas{display:flex;gap:8px;flex-wrap:wrap;min-height:24px;margin-bottom:10px}
+.sede .etq{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--azul);background:#EAF0FA;padding:3px 9px;border-radius:20px}
+.sede .etq.oro{color:#7a5a24;background:#F5EEDF}
+.sede h3{font-family:var(--serif);font-size:24px;margin-bottom:6px}
+.sede .dir{font-size:15px;margin-bottom:4px}
+.sede .tel,.sede .hor{font-size:14px;color:var(--gris)}
+.sede .acciones{margin-top:auto;padding-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.sede .boton{padding:12px 16px;font-size:11px}
+
+/* contacto */
+.tarjeta{background:var(--fondo);border-radius:18px;padding:44px 52px}
+.tarjeta h3{font-family:var(--serif);font-size:24px;color:var(--oro);padding-bottom:14px;margin-bottom:22px;position:relative}
+.tarjeta h3::after{content:"";position:absolute;left:0;bottom:0;width:70px;height:1px;background:var(--oro)}
+.tarjeta .agenda{font-weight:500;color:var(--tinta);margin-bottom:22px}
+.dato{display:grid;grid-template-columns:44px 1fr;align-items:center;gap:22px;padding:14px 0;border-top:1px solid var(--linea)}
+.dato svg{width:30px;height:30px;stroke:var(--oro);fill:none;stroke-width:1.4}
+.dato b{font-weight:500;color:var(--tinta)}
+
+/* antes de tu visita */
+.visita .encabezado{margin-bottom:40px}
+.acordeon{border-top:1px solid var(--linea)}
+.acordeon details{border-bottom:1px solid var(--linea)}
+.acordeon summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;font-family:var(--serif);font-size:20px;color:var(--tinta)}
+.acordeon summary::-webkit-details-marker{display:none}
+.acordeon summary::after{content:"+";font-family:var(--sans);font-weight:300;font-size:28px;color:var(--oro);transition:transform .25s}
+.acordeon details[open] summary::after{transform:rotate(45deg)}
+.acordeon .cuerpo{padding:0 4px 26px}
+.acordeon ul{padding-left:20px}
+.acordeon li{margin-bottom:6px}
+.acordeon li::marker{color:var(--oro)}
+
+/* marcas */
+.marcas{padding:56px 0 64px;border-top:1px solid var(--linea)}
+.marcas .ceja{display:block;text-align:center;margin-bottom:26px;color:var(--gris)}
+.fila-marcas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 46px}
+.fila-marcas span{font-family:var(--serif);font-size:19px;letter-spacing:.06em;text-transform:uppercase;color:#9aa0ad;transition:color .2s}
+.fila-marcas span:hover{color:var(--azul)}
+
+/* pie */
+.pie-pagina{background:var(--azul-tinta);color:#aebad1;padding:64px 0 28px;font-size:14px}
+.pie-pagina .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.pie-pagina img{height:46px;width:auto;margin-bottom:18px}
+.pie-pagina h4{font-family:var(--serif);font-weight:400;font-size:17px;color:#fff;margin-bottom:14px}
+.pie-pagina ul{list-style:none}
+.pie-pagina li{margin-bottom:8px}
+.pie-pagina a:hover{color:var(--oro-claro)}
+.pie-pagina .legal{padding-bottom:40px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);margin-top:48px;padding-top:22px;font-size:13px}
+
+/* botón flotante y ventana de sedes */
+.flotante{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;background:#1FAF5A;color:#fff;border:0;border-radius:40px;padding:13px 20px 13px 16px;font-family:var(--sans);font-weight:500;font-size:14px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.18);transition:transform .2s}
+.flotante:hover{transform:translateY(-2px)}
+.flotante svg{width:22px;height:22px;fill:#fff}
+
+/* resultados de Instagram */
+.intro-res{color:var(--gris);margin-top:10px}
+.grilla-posts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.post{position:relative;display:block;overflow:hidden;border-radius:12px;background:#e9e6df}
+.post img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+.post:hover img{transform:scale(1.04)}
+.post::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(7,26,61,.75))}
+.post span{position:absolute;z-index:1;left:14px;right:14px;bottom:12px;color:#fff;font-family:var(--serif);font-size:16px}
+@media (max-width:700px){.grilla-posts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding:0 20px 6px}.post{flex:0 0 64%;scroll-snap-align:start}}
+
+/* asistente de citas */
+.tambien-der{display:flex;align-items:center;gap:18px}
+.tambien-der .boton{padding:10px 18px;font-size:11px}
+.asistente{position:fixed;right:22px;bottom:22px;z-index:70;width:400px;height:min(640px,calc(100dvh - 44px));background:#fff;border-radius:18px;box-shadow:0 24px 70px rgba(7,26,61,.28),0 0 0 1px rgba(7,26,61,.06);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(16px) scale(.98);transform-origin:bottom right;transition:opacity .25s,transform .25s}
+.asistente.abierto{opacity:1;transform:none}
+.asistente-abierto .flotante{opacity:0;pointer-events:none}
+.as-tope{display:flex;align-items:center;gap:12px;background:var(--azul);color:#fff;padding:14px 12px 14px 16px}
+.as-tope img{width:40px;height:40px;border-radius:50%;background:#fff;flex:none}
+.as-tope div{flex:1;min-width:0;line-height:1.3}
+.as-tope strong{display:block;font-family:var(--serif);font-weight:400;font-size:17px}
+.as-tope span{font-size:12px;color:#cfd8ea}
+.as-ico{width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;display:grid;place-items:center;cursor:pointer;flex:none}
+.as-ico:hover{background:rgba(255,255,255,.2)}
+.as-ico svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.as-hilo{flex:1;overflow-y:auto;padding:18px 16px 10px;background:var(--fondo);display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.as-msg{max-width:86%;padding:10px 14px;border-radius:16px;font-size:14.5px;line-height:1.5;animation:as-entra .25s ease}
+.as-msg.bot{align-self:flex-start;background:#fff;color:var(--texto);border-bottom-left-radius:4px;box-shadow:0 1px 2px rgba(7,26,61,.06)}
+.as-msg.bot b{color:var(--tinta);font-weight:500}
+.as-msg.yo{align-self:flex-end;background:var(--azul);color:#fff;border-bottom-right-radius:4px}
+.as-msg.escribiendo{display:flex;gap:4px;padding:14px}
+.as-msg.escribiendo span{width:7px;height:7px;border-radius:50%;background:#b9bfcc;animation:as-punto 1s infinite}
+.as-msg.escribiendo span:nth-child(2){animation-delay:.15s}.as-msg.escribiendo span:nth-child(3){animation-delay:.3s}
+@keyframes as-punto{0%,60%,100%{opacity:.35;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+@keyframes as-entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.as-opciones{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 4px;animation:as-entra .25s ease}
+.as-opciones.columnas{flex-direction:column;align-items:stretch}
+.as-op{font-family:var(--sans);font-size:13.5px;line-height:1.3;text-align:left;background:#fff;color:var(--azul);border:1px solid #c9d3e6;border-radius:20px;padding:9px 14px;cursor:pointer;transition:background .2s,border-color .2s,color .2s;display:inline-flex;flex-direction:column;gap:2px}
+.as-opciones.columnas .as-op{border-radius:12px}
+.as-op:hover{border-color:var(--azul);background:#EEF2FA}
+.as-op b{font-family:var(--serif);font-weight:400;font-size:15px;color:var(--tinta)}
+.as-op small{font-size:12px;color:var(--gris)}
+.as-op.lleno{background:var(--azul);color:#fff;border-color:var(--azul)}
+.as-op.whatsapp{flex-direction:row;align-items:center;gap:10px;background:#1FAF5A;border-color:#1FAF5A;color:#fff;font-weight:500;padding:12px 16px;border-radius:12px}
+.as-op.whatsapp:hover{background:#18964c}
+.as-op.whatsapp svg{width:20px;height:20px;fill:#fff;flex:none}
+.as-opciones.final{flex-direction:column;align-items:stretch}
+.as-opciones.final .as-op{justify-content:center;text-align:center;align-items:center}
+.as-campo{display:flex;gap:8px;align-items:center;animation:as-entra .25s ease}
+.as-campo input{font:inherit;font-size:15px;padding:9px 12px;border:1px solid #c9d3e6;border-radius:12px;background:#fff;color:var(--tinta)}
+.as-msg.tarjeta-resumen{max-width:100%;width:100%;padding:14px 16px}
+.as-resumen{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px}
+.as-resumen dt{color:var(--gris)}
+.as-resumen dd{color:var(--tinta);font-weight:500}
+.as-pie{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--linea);background:#fff}
+.as-pie input{flex:1;min-width:0;font:inherit;font-size:15px;border:1px solid var(--linea);border-radius:22px;padding:10px 16px;outline:none;color:var(--tinta)}
+.as-pie input:focus{border-color:var(--azul)}
+.as-pie button{width:42px;height:42px;border-radius:50%;border:0;background:var(--azul);color:#fff;display:grid;place-items:center;cursor:pointer;flex:none}
+.as-pie button svg{width:18px;height:18px;fill:currentColor}
+@media (max-width:700px){
+  .asistente{inset:0;width:auto;height:100dvh;border-radius:0}
+  .asistente-abierto body{overflow:hidden}
+  .tambien-der{width:100%;justify-content:space-between}
+}
+
+/* aparición al bajar */
+.aparece{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.6,.2,1)}
+.aparece.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.aparece{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  .menu{display:none}
+  .cabecera .contenedor{grid-template-columns:44px 1fr 44px;height:76px}
+  .logo{justify-self:center}
+  .logo img{height:42px}
+  .hamburguesa{display:grid;place-items:center;justify-self:start}
+  .cabecera .contenedor>span{display:block}
+  .menu-movil{display:block;position:fixed;inset:76px 0 0;background:#fff;z-index:49;padding:26px 24px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:.25s}
+  .menu-movil.abierto{opacity:1;visibility:visible;transform:none}
+  .menu-movil a{display:block;padding:14px 4px;border-bottom:1px solid var(--linea);font-family:var(--serif);font-size:22px;color:var(--tinta)}
+  .menu-movil .boton{margin-top:26px;width:100%;justify-content:center;font-family:var(--sans);font-size:12px;color:#fff;border-bottom:0}
+  .barra .datos .ocultar-m{display:none}
+  .fila-equipo{grid-template-columns:repeat(3,1fr)}
+  .grilla-sedes{grid-template-columns:repeat(2,1fr)}
+  .pie-pagina .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  body{font-size:15.5px}
+  section{padding:68px 0}
+  .portada img{height:calc(100svh - 116px);min-height:520px}
+  .portada .pie{bottom:22px}
+  .frase{padding:54px 0 26px}
+  .dos-col,.grilla-serv,.grilla-sedes{grid-template-columns:1fr}
+  .dos-col{gap:30px}
+  .grilla-serv{gap:48px}
+  .mosaico{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+  .mosaico .g1{grid-column:span 2}
+  .mosaico .g4{grid-column:span 2}
+  .fila-equipo{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-20px;padding:0 20px 6px}
+  .persona{flex:0 0 62%;scroll-snap-align:start}
+  .tarjeta{padding:32px 22px}
+  .dato{grid-template-columns:34px 1fr;gap:14px}
+  .tambien{padding:24px 22px}
+  .sede .etiquetas:empty{display:none}
+  .pie-pagina .cols{grid-template-columns:1fr}
+  .flotante span{display:none}
+  .flotante{padding:15px;border-radius:50%}
+  .barra .datos{gap:16px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.24 8.24 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.23 3.7 8.23 8.24 0 4.54-3.69 8.24-8.22 8.24Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 7.2A4.8 4.8 0 1 0 12 16.8 4.8 4.8 0 0 0 12 7.2Zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2Zm6.1-8.1a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.4 8.1c-.1-1.5-.4-2.9-1.5-4-1.1-1.1-2.5-1.4-4-1.5-1.6-.1-6.3-.1-7.9 0-1.5.1-2.9.4-4 1.5S2.6 6.6 2.6 8.1c-.1 1.6-.1 6.3 0 7.9.1 1.5.4 2.9 1.5 4 1.1 1.1 2.5 1.4 4 1.5 1.6.1 6.3.1 7.9 0 1.5-.1 2.9-.4 4-1.5 1.1-1.1 1.4-2.5 1.5-4 .1-1.6.1-6.3-.1-7.9Zm-2 9.6a3.2 3.2 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.6.4s-4.4.1-5.6-.4a3.2 3.2 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.6a3.2 3.2 0 0 1 1.8-1.8c1.3-.5 4.3-.4 5.6-.4s4.4-.1 5.6.4a3.2 3.2 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.6s.1 4.4-.4 5.7Z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.6 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.3c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.7v3.2h2.7v8.1h3.2Z"/></symbol>
+  <symbol id="i-flor" viewBox="0 0 150 22"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M2 11h44"/><path d="M104 11h44"/><path d="M46 11c6 0 9-6 15-6 4 0 6 3 4 5.5-1.6 2-4.6 1.2-4.2-1"/><path d="M104 11c-6 0-9-6-15-6-4 0-6 3-4 5.5 1.6 2 4.6 1.2 4.2-1"/><path d="M46 11c6 0 9 6 15 6 4 0 6-3 4-5.5"/><path d="M104 11c-6 0-9 6-15 6-4 0-6-3-4-5.5"/></g><path d="M75 4.5 81.5 11 75 17.5 68.5 11Z" fill="currentColor"/><circle cx="2" cy="11" r="1.4" fill="currentColor"/><circle cx="148" cy="11" r="1.4" fill="currentColor"/></symbol>
+</svg>
+
+<!-- barra superior -->
+<div class="barra">
+  <div class="contenedor">
+    <div class="redes">
+      <a href="https://wa.link/h17ycu" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+      <a href="https://instagram.com/martinvidal_peluquerias" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      <a href="https://www.facebook.com/MartinVidalPeluqueria/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+    </div>
+    <div class="datos">
+      <span class="ocultar-m">Email: <b>info@martinvidal.com</b></span>
+      <span>Llamadas: <b><a href="tel:+576015741834">(60 1) 574 1834</a></b></span>
+    </div>
+  </div>
+</div>
+
+<!-- cabecera -->
+<header class="cabecera" id="cabecera">
+  <div class="contenedor">
+    <ul class="menu">
+      <li><a href="#inicio" class="activo">Inicio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+    </ul>
+    <button class="hamburguesa" id="abrir-menu" aria-label="Abrir menú" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    <a class="logo" href="#inicio" aria-label="Martin Vidal, inicio"><img src="img/marca/logo-azul.png" width="700" height="162" alt="Martin Vidal Peluquerías y Estética"></a>
+    <ul class="menu der">
+      <li><a href="#equipo">Equipo</a></li>
+      <li><a href="#sedes">Sedes</a></li>
+      <li><a href="#visita">Tu visita</a></li>
+    </ul>
+    <span></span>
+  </div>
+</header>
+<nav class="menu-movil" id="menu-movil" aria-label="Menú">
+  <a href="#inicio">Inicio</a>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#equipo">Equipo</a>
+  <a href="#sedes">Sedes</a>
+  <a href="#visita">Tu visita</a>
+  <button class="boton" data-agendar>Agenda tu cita</button>
+</nav>
+
+<main id="inicio">
+
+<!-- portada -->
+<div class="portada">
+  <picture><source media="(max-width: 700px) and (orientation: portrait)" type="image/avif" srcset="img/00-imagen-principal/hero-celular-9x16.avif"><source media="(max-width: 700px) and (orientation: portrait)" type="image/webp" srcset="img/00-imagen-principal/hero-celular-9x16.webp"><source media="(max-width: 700px) and (orientation: portrait)" srcset="img/00-imagen-principal/hero-celular-9x16.jpg"><source type="image/avif" srcset="img/00-imagen-principal/hero-escritorio-16x9-1200.avif 1200w, img/00-imagen-principal/hero-escritorio-16x9.avif 2560w" sizes="100vw"><source type="image/webp" srcset="img/00-imagen-principal/hero-escritorio-16x9-1200.webp 1200w, img/00-imagen-principal/hero-escritorio-16x9.webp 2560w" sizes="100vw"><img src="img/00-imagen-principal/hero-escritorio-16x9-1200.jpg" srcset="img/00-imagen-principal/hero-escritorio-16x9-1200.jpg 1200w, img/00-imagen-principal/hero-escritorio-16x9.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Salón principal de Martin Vidal en Cedritos: puestos de peluquería, espejo dorado y barbería al fondo bajo un techo blanco iluminado" fetchpriority="high" decoding="async"></picture>
+  <div class="rotulo"><strong>Martin Vidal · Peluquerías y Estética</strong><span>Bogotá · Villavicencio</span></div>
+  <div class="pie"><button class="boton" data-agendar><svg><use href="#i-wa" fill="currentColor"/></svg>Agenda tu cita</button></div>
+</div>
+<div class="linea-oro"></div>
+
+<!-- frase -->
+<div class="frase centro">
+  <div class="contenedor aparece">
+    <svg class="ornamento"><use href="#i-flor"/></svg>
+    <h1 class="titulo">Una historia de belleza en familia.</h1>
+    <p class="firma">Martin Vidal · Peluquerías y Estética</p>
+  </div>
+</div>
+
+<!-- nosotros -->
+<section class="intro" id="nosotros">
+  <div class="estrecho">
+    <div class="foto-grande aparece"><picture><source type="image/avif" srcset="img/A2-interior-general/martin-vidal-interior-general-h02_09583-1200.avif 1200w, img/A2-interior-general/martin-vidal-interior-general-h02_09583.avif 2400w" sizes="(max-width: 920px) 100vw, 880px"><source type="image/webp" srcset="img/A2-interior-general/martin-vidal-interior-general-h02_09583-1200.webp 1200w, img/A2-interior-general/martin-vidal-interior-general-h02_09583.webp 2400w" sizes="(max-width: 920px) 100vw, 880px"><img src="img/A2-interior-general/martin-vidal-interior-general-h02_09583-1200.jpg" srcset="img/A2-interior-general/martin-vidal-interior-general-h02_09583-1200.jpg 1200w, img/A2-interior-general/martin-vidal-interior-general-h02_09583.jpg 2400w" sizes="(max-width: 920px) 100vw, 880px" width="2400" height="1600" alt="Estilista atendiendo a una clienta en el salón principal" loading="lazy" decoding="async"></picture></div>
+    <div class="aparece">
+      <p class="ceja">Peluquerías y estética en Bogotá y Villavicencio</p>
+      <h2 class="titulo-sec">Moda real para gente real</h2>
+      <p class="lead">Te ofrecemos una experiencia de bienestar, confort, asesoría y el mejor servicio al cliente. Corte, color, barbería, manos y pies, estética y masajes en un mismo lugar, con profesionales que se toman el tiempo de escucharte antes de empezar.</p>
+    </div>
+    <div class="dos-col aparece">
+      <div>
+        <h3>Asesoría de verdad</h3>
+        <p>Cada cabello y cada rostro son distintos. Antes de cortar, colorear o tratar, te asesoramos para que el resultado vaya contigo, con tu estilo y con tu rutina.</p>
+      </div>
+      <div>
+        <h3>Marcas profesionales</h3>
+        <p>Trabajamos con marcas como Kérastase, L'Oréal Professionnel, Wella, Schwarzkopf y Olaplex para cuidar la salud de tu cabello en cada servicio.</p>
+      </div>
+    </div>
+    <div class="centro aparece"><button class="boton" data-agendar>Agendar cita</button></div>
+  </div>
+</section>
+
+<!-- servicios -->
+<section class="servicios fondo" id="servicios">
+  <div class="contenedor">
+    <div class="encabezado centro aparece">
+      <svg class="ornamento"><use href="#i-flor"/></svg>
+      <h2 class="titulo">Nuestros Servicios</h2>
+    </div>
+    <div class="grilla-serv">
+      <article class="serv aparece">
+        <div class="marco"><picture><source type="image/avif" srcset="img/A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577-1200.avif 1200w, img/A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577.avif 2400w" sizes="(max-width: 700px) 100vw, 570px"><source type="image/webp" srcset="img/A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577-1200.webp 1200w, img/A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577.webp 2400w" sizes="(max-width: 700px) 100vw, 570px"><img src="img/A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577-1200.jpg" srcset="img/A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577-1200.jpg 1200w, img/A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577.jpg 2400w" sizes="(max-width: 700px) 100vw, 570px" width="2400" height="1600" alt="Puesto de peluquería con silla negra, espejo y mesa de trabajo" loading="lazy" decoding="async"></picture></div>
+        <h3>Corte, color y peinado</h3>
+        <p>Corte y secado, coloración, mechas, iluminación y peinados. En el tocador te asesoramos para que el cambio se vea natural y te dure.</p>
+        <button class="boton" data-agendar data-servicio="corte-color">Agendar cita</button>
+      </article>
+      <article class="serv aparece">
+        <div class="marco"><picture><source type="image/avif" srcset="img/B-zona-lavado/martin-vidal-zona-lavado-h02_09601-1200.avif 1200w, img/B-zona-lavado/martin-vidal-zona-lavado-h02_09601.avif 2400w" sizes="(max-width: 700px) 100vw, 570px"><source type="image/webp" srcset="img/B-zona-lavado/martin-vidal-zona-lavado-h02_09601-1200.webp 1200w, img/B-zona-lavado/martin-vidal-zona-lavado-h02_09601.webp 2400w" sizes="(max-width: 700px) 100vw, 570px"><img src="img/B-zona-lavado/martin-vidal-zona-lavado-h02_09601-1200.jpg" srcset="img/B-zona-lavado/martin-vidal-zona-lavado-h02_09601-1200.jpg 1200w, img/B-zona-lavado/martin-vidal-zona-lavado-h02_09601.jpg 2400w" sizes="(max-width: 700px) 100vw, 570px" width="2400" height="1600" alt="Zona de lavado con sillas lavacabezas negras" loading="lazy" decoding="async"></picture></div>
+        <h3>Bath y terapia capilar</h3>
+        <p>Lavado, masaje y terapia capilar, con tratamientos de recuperación como Olaplex y BlondMe de Schwarzkopf para devolverle fuerza y brillo a tu cabello.</p>
+        <button class="boton" data-agendar data-servicio="bath">Agendar cita</button>
+      </article>
+      <article class="serv aparece">
+        <div class="marco"><picture><source type="image/avif" srcset="img/B-barberia/martin-vidal-barberia-h01_09613-1200.avif 1200w, img/B-barberia/martin-vidal-barberia-h01_09613.avif 2400w" sizes="(max-width: 700px) 100vw, 570px"><source type="image/webp" srcset="img/B-barberia/martin-vidal-barberia-h01_09613-1200.webp 1200w, img/B-barberia/martin-vidal-barberia-h01_09613.webp 2400w" sizes="(max-width: 700px) 100vw, 570px"><img src="img/B-barberia/martin-vidal-barberia-h01_09613-1200.jpg" srcset="img/B-barberia/martin-vidal-barberia-h01_09613-1200.jpg 1200w, img/B-barberia/martin-vidal-barberia-h01_09613.jpg 2400w" sizes="(max-width: 700px) 100vw, 570px" width="2400" height="1600" alt="Barbería de Martin Vidal con sillas clásicas de barbero y espejos" loading="lazy" decoding="async"></picture></div>
+        <h3>Barbería</h3>
+        <p><span class="cita">«No hay hombres feos… solo hombres que no conocen a un buen barbero».</span> Corte y arreglo de barba en sillas clásicas de barbero.</p>
+        <button class="boton" data-agendar data-servicio="barberia">Agendar cita</button>
+      </article>
+      <article class="serv aparece">
+        <div class="marco"><picture><source type="image/avif" srcset="img/A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628-1200.avif 1200w, img/A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628.avif 2400w" sizes="(max-width: 700px) 100vw, 570px"><source type="image/webp" srcset="img/A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628-1200.webp 1200w, img/A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628.webp 2400w" sizes="(max-width: 700px) 100vw, 570px"><img src="img/A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628-1200.jpg" srcset="img/A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628-1200.jpg 1200w, img/A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628.jpg 2400w" sizes="(max-width: 700px) 100vw, 570px" width="2400" height="1600" alt="Zona de manos y pies con sillas de spa azules para pedicure" loading="lazy" decoding="async"></picture></div>
+        <h3>Spa de manos y pies</h3>
+        <p>Manicure y pedicure en sillas de spa, con una carta amplia de esmaltes y el tiempo que tus manos y tus pies merecen.</p>
+        <button class="boton" data-agendar data-servicio="manos-pies">Agendar cita</button>
+      </article>
+      <article class="serv aparece">
+        <div class="marco"><picture><source type="image/avif" srcset="img/A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681-1200.avif 1200w, img/A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681.avif 2400w" sizes="(max-width: 700px) 100vw, 570px"><source type="image/webp" srcset="img/A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681-1200.webp 1200w, img/A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681.webp 2400w" sizes="(max-width: 700px) 100vw, 570px"><img src="img/A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681-1200.jpg" srcset="img/A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681-1200.jpg 1200w, img/A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681.jpg 2400w" sizes="(max-width: 700px) 100vw, 570px" width="2400" height="1600" alt="Cabina de estética facial con camilla y lavamanos" loading="lazy" decoding="async"></picture></div>
+        <h3>Estética facial y corporal</h3>
+        <p>Tratamientos faciales y corporales, aparatología y depilación facial y corporal con cera o hilo, en cabinas privadas.</p>
+        <button class="boton" data-agendar data-servicio="estetica">Agendar cita</button>
+      </article>
+      <article class="serv aparece">
+        <div class="marco"><picture><source type="image/avif" srcset="img/A7-masajes/martin-vidal-masajes-h01_09676-1200.avif 1200w, img/A7-masajes/martin-vidal-masajes-h01_09676.avif 2400w" sizes="(max-width: 700px) 100vw, 570px"><source type="image/webp" srcset="img/A7-masajes/martin-vidal-masajes-h01_09676-1200.webp 1200w, img/A7-masajes/martin-vidal-masajes-h01_09676.webp 2400w" sizes="(max-width: 700px) 100vw, 570px"><img src="img/A7-masajes/martin-vidal-masajes-h01_09676-1200.jpg" srcset="img/A7-masajes/martin-vidal-masajes-h01_09676-1200.jpg 1200w, img/A7-masajes/martin-vidal-masajes-h01_09676.jpg 2400w" sizes="(max-width: 700px) 100vw, 570px" width="2400" height="1600" alt="Cabina de masajes con camilla y luz cálida" loading="lazy" decoding="async"></picture></div>
+        <h3>Masajes y rituales</h3>
+        <p>Masajes y rituales para desconectarte un rato, individuales o por paquetes, en un espacio tranquilo y de luz cálida.</p>
+        <button class="boton" data-agendar data-servicio="masajes">Agendar cita</button>
+      </article>
+    </div>
+    <div class="tambien aparece">
+      <ul>
+        <li>Cejas y pestañas</li>
+        <li>Maquillaje social y artístico</li>
+        <li>Asesoría de imagen</li>
+      </ul>
+      <div class="tambien-der"><small>Cejas y pestañas desde $44.000</small><button class="boton borde" data-agendar data-servicio="cejas">Agendar</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- lo que nos apasiona -->
+<section class="pasion centro">
+  <div class="contenedor aparece">
+    <svg class="ornamento"><use href="#i-flor"/></svg>
+    <p class="ceja">Lo que nos apasiona</p>
+    <h2 class="titulo">La belleza capilar es nuestra pasión diaria. Con nosotros estarás en las mejores manos.</h2>
+  </div>
+</section>
+
+<!-- resultados (portadas de reels de Instagram) -->
+<section class="resultados" id="resultados">
+  <div class="contenedor">
+    <div class="centro aparece">
+      <p class="ceja">Resultados reales</p>
+      <h2 class="titulo-sec" style="margin-top:8px">Cambios que hablan por sí solos</h2>
+      <p class="intro-res">Más de 15 mil personas siguen nuestro trabajo en Instagram.</p>
+    </div>
+    <div class="grilla-posts">
+      <a class="post aparece" href="https://www.instagram.com/martinvidal_peluquerias/reel/DOPP9FXDVK3/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/instagram/DOPP9FXDVK3.webp"><img src="img/instagram/DOPP9FXDVK3.jpg" width="720" height="960" alt="Clienta de Martin Vidal con un rubio luminoso y ondas" loading="lazy" decoding="async"></picture><span>Rubios a la medida</span></a>
+      <a class="post aparece" href="https://www.instagram.com/martinvidal_peluquerias/reel/DKdGI1VyM00/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/instagram/DKdGI1VyM00.webp"><img src="img/instagram/DKdGI1VyM00.jpg" width="720" height="960" alt="Clienta con rubio cálido y ondas, sosteniendo un producto BlondMe" loading="lazy" decoding="async"></picture><span>BlondMe de Schwarzkopf</span></a>
+      <a class="post aparece" href="https://www.instagram.com/martinvidal_peluquerias/reel/DgLdow9Rg19/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/instagram/DgLdow9Rg19.webp"><img src="img/instagram/DgLdow9Rg19.jpg" width="720" height="960" alt="Clienta y estilista de Martin Vidal después de un tratamiento con Olaplex" loading="lazy" decoding="async"></picture><span>Tratamiento con Olaplex</span></a>
+      <a class="post aparece" href="https://www.instagram.com/martinvidal_peluquerias/reel/Df5t2xeKbqp/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/instagram/Df5t2xeKbqp.webp"><img src="img/instagram/Df5t2xeKbqp.jpg" width="720" height="960" alt="Clienta con iluminaciones y contorno de color" loading="lazy" decoding="async"></picture><span>Iluminaciones</span></a>
+      <a class="post aparece" href="https://www.instagram.com/martinvidal_peluquerias/reel/Dfw8wD9HLnv/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/instagram/Dfw8wD9HLnv.webp"><img src="img/instagram/Dfw8wD9HLnv.jpg" width="720" height="960" alt="Manos con uñas almendradas en tono nude con detalles dorados" loading="lazy" decoding="async"></picture><span>Uñas en tendencia</span></a>
+      <a class="post aparece" href="https://www.instagram.com/martinvidal_peluquerias/reel/Dfs0PiMjqKd/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/instagram/Dfs0PiMjqKd.webp"><img src="img/instagram/Dfs0PiMjqKd.jpg" width="720" height="960" alt="Cliente con corte masculino hecho en la barbería de Portoalegre" loading="lazy" decoding="async"></picture><span>Barbería · Portoalegre</span></a>
+      <a class="post aparece" href="https://www.instagram.com/martinvidal_peluquerias/reel/DfihDYpEUP1/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/instagram/DfihDYpEUP1.webp"><img src="img/instagram/DfihDYpEUP1.jpg" width="720" height="960" alt="Peinado semirrecogido con ondas y tiara para unos 15 años" loading="lazy" decoding="async"></picture><span>Peinado de 15 años</span></a>
+      <a class="post aparece" href="https://www.instagram.com/martinvidal_peluquerias/reel/DfVY8AZq1_X/" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/instagram/DfVY8AZq1_X.webp"><img src="img/instagram/DfVY8AZq1_X.jpg" width="720" height="960" alt="Estilista mostrando un balayage con ondas largas" loading="lazy" decoding="async"></picture><span>Balayage</span></a>
+    </div>
+    <div class="centro aparece" style="margin-top:40px"><a class="boton borde" href="https://instagram.com/martinvidal_peluquerias" target="_blank" rel="noopener"><svg><use href="#i-ig" fill="currentColor"/></svg>@martinvidal_peluquerias</a></div>
+  </div>
+</section>
+
+<!-- espacios -->
+<section class="espacios fondo" id="espacios">
+  <div class="contenedor">
+    <div class="centro aparece">
+      <p class="ceja">Nuestros espacios</p>
+      <h2 class="titulo-sec" style="margin-top:8px">Un lugar pensado para que te quedes</h2>
+    </div>
+    <div class="mosaico">
+      <figure class="g1 aparece"><picture><source type="image/avif" srcset="img/A2-interior-general/martin-vidal-interior-general-h01_09703-1200.avif 1200w, img/A2-interior-general/martin-vidal-interior-general-h01_09703.avif 2400w" sizes="(max-width: 700px) 100vw, 590px"><source type="image/webp" srcset="img/A2-interior-general/martin-vidal-interior-general-h01_09703-1200.webp 1200w, img/A2-interior-general/martin-vidal-interior-general-h01_09703.webp 2400w" sizes="(max-width: 700px) 100vw, 590px"><img src="img/A2-interior-general/martin-vidal-interior-general-h01_09703-1200.jpg" srcset="img/A2-interior-general/martin-vidal-interior-general-h01_09703-1200.jpg 1200w, img/A2-interior-general/martin-vidal-interior-general-h01_09703.jpg 2400w" sizes="(max-width: 700px) 100vw, 590px" width="2400" height="1600" alt="Salón principal de Martin Vidal, con puestos de peluquería y clientas siendo atendidas" loading="lazy" decoding="async"></picture><figcaption>Salón principal</figcaption></figure>
+      <figure class="g2 aparece"><picture><source type="image/avif" srcset="img/B-barberia/martin-vidal-barberia-v01_09608.avif"><source type="image/webp" srcset="img/B-barberia/martin-vidal-barberia-v01_09608.webp"><img src="img/B-barberia/martin-vidal-barberia-v01_09608.jpg" width="1200" height="1800" alt="Barbería de Martin Vidal con sillas clásicas de barbero y espejos" loading="lazy" decoding="async"></picture><figcaption>Barbería</figcaption></figure>
+      <figure class="g3 aparece"><picture><source type="image/avif" srcset="img/B-zona-lavado/martin-vidal-zona-lavado-v01_09597.avif"><source type="image/webp" srcset="img/B-zona-lavado/martin-vidal-zona-lavado-v01_09597.webp"><img src="img/B-zona-lavado/martin-vidal-zona-lavado-v01_09597.jpg" width="1200" height="1800" alt="Zona de lavado con sillas lavacabezas negras" loading="lazy" decoding="async"></picture><figcaption>Bath</figcaption></figure>
+      <figure class="g4 aparece"><picture><source type="image/avif" srcset="img/A1-fachada/martin-vidal-fachada-h01_09547-1200.avif 1200w, img/A1-fachada/martin-vidal-fachada-h01_09547.avif 2400w" sizes="(max-width: 700px) 100vw, 590px"><source type="image/webp" srcset="img/A1-fachada/martin-vidal-fachada-h01_09547-1200.webp 1200w, img/A1-fachada/martin-vidal-fachada-h01_09547.webp 2400w" sizes="(max-width: 700px) 100vw, 590px"><img src="img/A1-fachada/martin-vidal-fachada-h01_09547-1200.jpg" srcset="img/A1-fachada/martin-vidal-fachada-h01_09547-1200.jpg 1200w, img/A1-fachada/martin-vidal-fachada-h01_09547.jpg 2400w" sizes="(max-width: 700px) 100vw, 590px" width="2400" height="1600" alt="Fachada de Martin Vidal Peluquería y Estética en Cedritos, con su aviso azul" loading="lazy" decoding="async"></picture><figcaption>Nuestra fachada</figcaption></figure>
+      <figure class="aparece"><picture><source type="image/avif" srcset="img/B-sala-espera/martin-vidal-sala-espera-h01_09645-1200.avif 1200w, img/B-sala-espera/martin-vidal-sala-espera-h01_09645.avif 2400w" sizes="(max-width: 700px) 50vw, 290px"><source type="image/webp" srcset="img/B-sala-espera/martin-vidal-sala-espera-h01_09645-1200.webp 1200w, img/B-sala-espera/martin-vidal-sala-espera-h01_09645.webp 2400w" sizes="(max-width: 700px) 50vw, 290px"><img src="img/B-sala-espera/martin-vidal-sala-espera-h01_09645-1200.jpg" srcset="img/B-sala-espera/martin-vidal-sala-espera-h01_09645-1200.jpg 1200w, img/B-sala-espera/martin-vidal-sala-espera-h01_09645.jpg 2400w" sizes="(max-width: 700px) 50vw, 290px" width="2400" height="1600" alt="Sala de espera con sillas tapizadas y mesa de revistas" loading="lazy" decoding="async"></picture><figcaption>Sala de espera</figcaption></figure>
+      <figure class="aparece"><picture><source type="image/avif" srcset="img/A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642-1200.avif 1200w, img/A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642.avif 2400w" sizes="(max-width: 700px) 50vw, 290px"><source type="image/webp" srcset="img/A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642-1200.webp 1200w, img/A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642.webp 2400w" sizes="(max-width: 700px) 50vw, 290px"><img src="img/A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642-1200.jpg" srcset="img/A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642-1200.jpg 1200w, img/A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642.jpg 2400w" sizes="(max-width: 700px) 50vw, 290px" width="2400" height="1600" alt="Mesa de manicure con exhibidor de esmaltes" loading="lazy" decoding="async"></picture><figcaption>Manos y pies</figcaption></figure>
+    </div>
+    <p class="nota-foto centro">Fotografías de nuestra sede Cedritos.</p>
+  </div>
+</section>
+
+<!-- equipo -->
+<section class="equipo" id="equipo">
+  <div class="contenedor">
+    <div class="centro aparece">
+      <p class="ceja">Nuestro equipo</p>
+      <h2 class="titulo-sec">Las manos detrás de cada cambio</h2>
+      <p class="intro-eq">Estilistas, coloristas, barberos y especialistas en estética que te atienden como en casa.</p>
+    </div>
+    <div class="fila-equipo">
+      <!-- EQUIPO: reemplazar [Nombre] y [Cargo] por los datos reales de cada persona -->
+      <figure class="persona aparece"><div class="marco"><picture><source type="image/avif" srcset="img/A3-equipo/martin-vidal-equipo-v01_09657.avif"><source type="image/webp" srcset="img/A3-equipo/martin-vidal-equipo-v01_09657.webp"><img src="img/A3-equipo/martin-vidal-equipo-v01_09657.jpg" width="1200" height="1800" alt="Integrante del equipo de Martin Vidal en la sede Cedritos" loading="lazy" decoding="async"></picture></div><h3>[Nombre]</h3><p>[Cargo]</p></figure>
+      <figure class="persona aparece"><div class="marco"><picture><source type="image/avif" srcset="img/A3-equipo/martin-vidal-equipo-v03_09693.avif"><source type="image/webp" srcset="img/A3-equipo/martin-vidal-equipo-v03_09693.webp"><img src="img/A3-equipo/martin-vidal-equipo-v03_09693.jpg" width="1200" height="1800" alt="Integrante del equipo de Martin Vidal en la sede Cedritos" loading="lazy" decoding="async"></picture></div><h3>[Nombre]</h3><p>[Cargo]</p></figure>
+      <figure class="persona aparece"><div class="marco"><picture><source type="image/avif" srcset="img/A3-equipo/martin-vidal-equipo-v05_09714.avif"><source type="image/webp" srcset="img/A3-equipo/martin-vidal-equipo-v05_09714.webp"><img src="img/A3-equipo/martin-vidal-equipo-v05_09714.jpg" width="1200" height="1800" alt="Integrante del equipo de Martin Vidal en la sede Cedritos" loading="lazy" decoding="async"></picture></div><h3>[Nombre]</h3><p>[Cargo]</p></figure>
+      <figure class="persona aparece"><div class="marco"><picture><source type="image/avif" srcset="img/A3-equipo/martin-vidal-equipo-v02_09663.avif"><source type="image/webp" srcset="img/A3-equipo/martin-vidal-equipo-v02_09663.webp"><img src="img/A3-equipo/martin-vidal-equipo-v02_09663.jpg" width="1200" height="1800" alt="Integrante del equipo de Martin Vidal en la sede Cedritos" loading="lazy" decoding="async"></picture></div><h3>[Nombre]</h3><p>[Cargo]</p></figure>
+      <figure class="persona aparece"><div class="marco"><picture><source type="image/avif" srcset="img/A3-equipo/martin-vidal-equipo-v04_09706.avif"><source type="image/webp" srcset="img/A3-equipo/martin-vidal-equipo-v04_09706.webp"><img src="img/A3-equipo/martin-vidal-equipo-v04_09706.jpg" width="1200" height="1800" alt="Integrante del equipo de Martin Vidal en la sede Cedritos" loading="lazy" decoding="async"></picture></div><h3>[Nombre]</h3><p>[Cargo]</p></figure>
+    </div>
+  </div>
+</section>
+
+<!-- sedes -->
+<section class="sedes fondo" id="sedes">
+  <div class="contenedor">
+    <div class="centro aparece">
+      <svg class="ornamento"><use href="#i-flor"/></svg>
+      <p class="ceja">Nuestras sedes</p>
+      <h2 class="titulo" style="margin-top:8px">Ocho sedes en Bogotá y una en Villavicencio</h2>
+    </div>
+    <div class="grilla-sedes" id="lista-sedes">
+      <article class="sede aparece" data-nombre="Chicó Navarra" data-zona="Sede principal · Av. 19 # 109a-65" data-wa="https://wa.link/6hwueu">
+        <div class="etiquetas"><span class="etq oro">Sede principal</span><span class="etq">Parqueadero propio</span></div>
+        <h3>Chicó Navarra</h3>
+        <p class="dir">Av. 19 # 109a-65, Bogotá</p>
+        <p class="tel"><a href="tel:+573203332342">+57 320 333 2342</a></p>
+        <p class="hor">L–S 6:30 a. m. – 6:45 p. m. · D y festivos 9 a. m. – 5 p. m.</p>
+        <div class="acciones"><button class="boton" data-agendar data-sede="chico"><svg><use href="#i-wa" fill="currentColor"/></svg>Agendar</button><a class="boton borde" href="https://www.google.com/maps/search/?api=1&query=Martin+Vidal+Av.+19+109a-65+Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar</a></div>
+      </article>
+      <article class="sede aparece" data-nombre="Cedritos" data-zona="Calle 140 # 11-50" data-wa="https://wa.link/nspgbi">
+        <div class="etiquetas"><span class="etq">Parqueadero propio</span></div>
+        <h3>Cedritos</h3>
+        <p class="dir">Calle 140 # 11-50, Bogotá</p>
+        <p class="tel"><a href="tel:+573108352984">+57 310 835 2984</a></p>
+        <div class="acciones"><button class="boton" data-agendar data-sede="cedritos"><svg><use href="#i-wa" fill="currentColor"/></svg>Agendar</button><a class="boton borde" href="https://www.google.com/maps/search/?api=1&query=Martin+Vidal+Calle+140+11-50+Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar</a></div>
+      </article>
+      <article class="sede aparece" data-nombre="Portoalegre" data-zona="Cra. 58 # 137b-01" data-wa="https://wa.link/7d9g9r">
+        <div class="etiquetas"></div>
+        <h3>Portoalegre</h3>
+        <p class="dir">Carrera 58 # 137b-01, locales 44 al 46, Bogotá</p>
+        <p class="tel"><a href="tel:+573135353447">+57 313 535 3447</a></p>
+        <div class="acciones"><button class="boton" data-agendar data-sede="portoalegre"><svg><use href="#i-wa" fill="currentColor"/></svg>Agendar</button><a class="boton borde" href="https://www.google.com/maps/search/?api=1&query=Martin+Vidal+Portoalegre+Carrera+58+137b-01+Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar</a></div>
+      </article>
+      <article class="sede aparece" data-nombre="Colina Campestre" data-zona="Cra. 58 # 137a-36" data-wa="https://wa.link/j4588c">
+        <div class="etiquetas"></div>
+        <h3>Colina Campestre</h3>
+        <p class="dir">Carrera 58 # 137a-36, Bogotá</p>
+        <p class="tel"><a href="tel:+573105381698">+57 310 538 1698</a></p>
+        <div class="acciones"><button class="boton" data-agendar data-sede="colina"><svg><use href="#i-wa" fill="currentColor"/></svg>Agendar</button><a class="boton borde" href="https://www.google.com/maps/search/?api=1&query=Martin+Vidal+Colina+Campestre+Carrera+58+137a-36+Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar</a></div>
+      </article>
+      <article class="sede aparece" data-nombre="Cedro Golf" data-zona="Cra. 7b # 146-90" data-wa="https://wa.link/vcefaf">
+        <div class="etiquetas"></div>
+        <h3>Cedro Golf</h3>
+        <p class="dir">Carrera 7b # 146-90, local 1, Bogotá</p>
+        <p class="tel"><a href="tel:+573108080759">+57 310 808 0759</a></p>
+        <div class="acciones"><button class="boton" data-agendar data-sede="cedro-golf"><svg><use href="#i-wa" fill="currentColor"/></svg>Agendar</button><a class="boton borde" href="https://www.google.com/maps/search/?api=1&query=Martin+Vidal+Cedro+Golf+Carrera+7b+146-90+Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar</a></div>
+      </article>
+      <article class="sede aparece" data-nombre="Ikebana" data-zona="Calle 169b # 67-85" data-wa="https://wa.link/ir2nm4">
+        <div class="etiquetas"></div>
+        <h3>Ikebana</h3>
+        <p class="dir">Calle 169b # 67-85, locales 1 al 7, Bogotá</p>
+        <p class="tel"><a href="tel:+573105176356">+57 310 517 6356</a></p>
+        <div class="acciones"><button class="boton" data-agendar data-sede="ikebana"><svg><use href="#i-wa" fill="currentColor"/></svg>Agendar</button><a class="boton borde" href="https://www.google.com/maps/search/?api=1&query=Martin+Vidal+Ikebana+Calle+169b+67-85+Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar</a></div>
+      </article>
+      <article class="sede aparece" data-nombre="San José de Bavaria" data-zona="Calle 169b # 67-61" data-wa="https://wa.link/0tu4cc">
+        <div class="etiquetas"></div>
+        <h3>San José de Bavaria</h3>
+        <p class="dir">Calle 169b # 67-61, locales 6 y 7, Bogotá</p>
+        <p class="tel"><a href="tel:+573105387042">+57 310 538 7042</a></p>
+        <div class="acciones"><button class="boton" data-agendar data-sede="bavaria"><svg><use href="#i-wa" fill="currentColor"/></svg>Agendar</button><a class="boton borde" href="https://www.google.com/maps/search/?api=1&query=Martin+Vidal+San+Jos%C3%A9+de+Bavaria+Calle+169b+67-61+Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar</a></div>
+      </article>
+      <article class="sede aparece" data-nombre="Pasadena" data-zona="Cra. 53 # 102a-77" data-wa="https://wa.link/usmyft">
+        <div class="etiquetas"></div>
+        <h3>Pasadena</h3>
+        <p class="dir">Carrera 53 # 102a-77, local 202, Bogotá</p>
+        <p class="tel"><a href="tel:+573104701781">+57 310 470 1781</a></p>
+        <div class="acciones"><button class="boton" data-agendar data-sede="pasadena"><svg><use href="#i-wa" fill="currentColor"/></svg>Agendar</button><a class="boton borde" href="https://www.google.com/maps/search/?api=1&query=Martin+Vidal+Pasadena+Carrera+53+102a-77+Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar</a></div>
+      </article>
+      <article class="sede aparece" data-nombre="Villavicencio" data-zona="C. C. Primavera Urbana" data-wa="https://wa.link/uqoark">
+        <div class="etiquetas"><span class="etq">C. C. Primavera Urbana</span></div>
+        <h3>Villavicencio</h3>
+        <p class="dir">Calle 15 # 40a-01, locales 250 al 261, Villavicencio</p>
+        <p class="tel"><a href="tel:+573103274699">+57 310 327 4699</a></p>
+        <div class="acciones"><button class="boton" data-agendar data-sede="villavicencio"><svg><use href="#i-wa" fill="currentColor"/></svg>Agendar</button><a class="boton borde" href="https://www.google.com/maps/search/?api=1&query=Martin+Vidal+Primavera+Urbana+Villavicencio" target="_blank" rel="noopener">Cómo llegar</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- contacto -->
+<section class="contacto" id="contacto">
+  <div class="estrecho">
+    <div class="tarjeta aparece">
+      <h3>Permítenos consentirte</h3>
+      <p class="agenda">Agenda con nosotros ⤵</p>
+      <div class="dato"><svg viewBox="0 0 32 32"><path d="M16 29s-9-8.3-9-15a9 9 0 0 1 18 0c0 6.7-9 15-9 15Z"/><circle cx="16" cy="14" r="3.4"/></svg><p>Sede principal: <b>Av. 19 # 109a-65, Bogotá, Colombia</b></p></div>
+      <div class="dato"><svg viewBox="0 0 32 32"><path d="M9.5 4.5 13 5l2 6-3 2a15 15 0 0 0 7 7l2-3 6 2 .5 3.5c0 1.6-1.4 3-3 3C14.6 25.5 6.5 17.4 6.5 7.5c0-1.6 1.4-3 3-3Z"/></svg><p>Línea fija: <b><a href="tel:+576015741834">(60 1) 574 1834</a></b> · WhatsApp: <b><a href="https://wa.link/h17ycu" target="_blank" rel="noopener">escríbenos aquí</a></b></p></div>
+      <div class="dato"><svg viewBox="0 0 32 32"><rect x="4.5" y="7.5" width="23" height="17" rx="1.5"/><path d="m5 8.5 11 9 11-9"/></svg><p>Email: <b><a href="mailto:info@martinvidal.com">info@martinvidal.com</a></b></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- antes de tu visita -->
+<section class="visita fondo" id="visita">
+  <div class="estrecho">
+    <div class="encabezado centro aparece">
+      <svg class="ornamento"><use href="#i-flor"/></svg>
+      <p class="ceja">Información importante</p>
+      <h2 class="titulo-sec" style="margin-top:8px">Antes y después de tu visita</h2>
+    </div>
+    <div class="acordeon aparece">
+      <details>
+        <summary>Antes y después de una intervención de color</summary>
+        <div class="cuerpo"><ul>
+          <li>Si vas a hacerte base, no laves tu cabello 24 horas antes.</li>
+          <li>Si te vas a hacer mechas, lo ideal es permitir un lavado con champú detox en la peluquería.</li>
+          <li>No lavar el cabello los 5 días anteriores con champú de henna u otras plantas que puedan interferir con el tinte.</li>
+          <li>Informa a tu técnico de color si tienes alguna alergia de piel o sensibilidad a químicos.</li>
+          <li>Pregunta cuál es el tratamiento ideal (hidratante o mascarilla) para mantener tu tono por más tiempo en casa.</li>
+        </ul></div>
+      </details>
+      <details>
+        <summary>Antes y después de un tratamiento estético</summary>
+        <div class="cuerpo"><ul>
+          <li>En lo posible, llega sin maquillaje en el rostro.</li>
+          <li>No te depiles ni afeites la zona 48 horas antes.</li>
+          <li>Cuéntanos qué medicamentos tomas antes de iniciar cualquier tratamiento.</li>
+          <li>Evita el sol y las cámaras bronceadoras al menos una semana antes.</li>
+          <li>No exfolies tu piel 3 días antes del tratamiento.</li>
+          <li>Después, aplica protector solar cada 6 horas.</li>
+          <li>Si es corporal, no apliques cremas ni aceites antes del procedimiento, y en lo posible no llegues lleno o llena a la cita.</li>
+        </ul></div>
+      </details>
+      <details>
+        <summary>Política de cancelación</summary>
+        <div class="cuerpo"><p>Si ya confirmamos tu espacio y el profesional que te atenderá pero se te presenta un inconveniente, intenta cancelar al menos con una hora de antelación, para darle el espacio a otra persona que esté en espera.</p></div>
+      </details>
+      <details>
+        <summary>Reglas de la casa y formas de pago</summary>
+        <div class="cuerpo"><ul>
+          <li>Amamos las mascotas como tú, pero por disposición del Ministerio de Salud no pueden ingresar.</li>
+          <li>Nuestros espacios son libres de humo.</li>
+          <li>Chicó y Cedritos tienen parqueadero propio; las demás sedes tienen convenio con la plaza o el centro comercial donde están.</li>
+          <li>Wi-Fi gratis: pide la clave en recepción.</li>
+          <li>Recibimos todas las tarjetas débito y crédito, efectivo y transferencia.</li>
+        </ul></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- marcas -->
+<div class="marcas">
+  <div class="contenedor">
+    <span class="ceja">Marcas con las que trabajamos</span>
+    <div class="fila-marcas">
+      <span>Kérastase</span><span>L'Oréal</span><span>Wella</span><span>Schwarzkopf</span><span>Olaplex</span><span>Moroccanoil</span><span>Sebastian</span><span>Authentic Beauty Concept</span><span>BlondMe</span>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="pie-pagina">
+  <div class="contenedor">
+    <div class="cols">
+      <div>
+        <img src="img/marca/logo-blanco.png" width="700" height="162" alt="Martin Vidal Peluquerías y Estética" loading="lazy">
+        <p>Una historia de belleza en familia.<br>Somos una marca del Grupo Vidal.</p>
+      </div>
+      <div>
+        <h4>Visítanos</h4>
+        <ul>
+          <li><a href="#sedes">Nuestras 9 sedes</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#visita">Antes de tu visita</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <ul>
+          <li><a href="https://instagram.com/martinvidal_peluquerias" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/MartinVidalPeluqueria/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/martinvidaleducacion/" target="_blank" rel="noopener">Martin Vidal Educación</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+576015741834">(60 1) 574 1834</a></li>
+          <li><a href="mailto:info@martinvidal.com">info@martinvidal.com</a></li>
+          <li><a href="https://wa.link/h17ycu" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>Copyright © 2026 Martin Vidal Peluquerías. Todos los derechos reservados.</span>
+      <span><a href="https://martinvidal.com/politica-de-tratamiento-de-datos/" target="_blank" rel="noopener">Política de tratamiento de datos</a> · <a href="https://martinvidal.com/politica-de-cookies/" target="_blank" rel="noopener">Política de cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- botón flotante: abre el asistente de citas (asistente.js) -->
+<button class="flotante" data-agendar aria-label="Agenda tu cita"><svg><use href="#i-wa"/></svg><span>Agenda tu cita</span></button>
+
+
+<script src="asistente.js"></script>
+<script>
+(() => {
+  const menu = document.getElementById('menu-movil');
+  const botonMenu = document.getElementById('abrir-menu');
+  const cerrarMenu = () => { menu.classList.remove('abierto'); botonMenu.setAttribute('aria-expanded', 'false'); };
+
+  // cualquier botón "Agendar" abre el asistente con el servicio o la sede que corresponda
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-agendar]');
+    if (!b) return;
+    cerrarMenu();
+    window.MartinVidalAsistente.abrir({ servicio: b.dataset.servicio, sede: b.dataset.sede });
+  });
+
+  botonMenu.addEventListener('click', () => {
+    menu.style.top = cabecera.getBoundingClientRect().bottom + 'px';
+    const abierto = menu.classList.toggle('abierto');
+    botonMenu.setAttribute('aria-expanded', String(abierto));
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', cerrarMenu));
+
+  // sombra de la cabecera y enlace activo
+  const cabecera = document.getElementById('cabecera');
+  const enlaces = [...document.querySelectorAll('.menu a')];
+  const secciones = enlaces.map(a => document.querySelector(a.getAttribute('href')));
+  const alBajar = () => {
+    cabecera.classList.toggle('con-sombra', scrollY > 40);
+    let actual = 0;
+    secciones.forEach((s, i) => { if (s && s.getBoundingClientRect().top < 160) actual = i; });
+    enlaces.forEach((a, i) => a.classList.toggle('activo', i === actual));
+  };
+  addEventListener('scroll', alBajar, { passive: true });
+  alBajar();
+
+  // aparición suave
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visto'); obs.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.aparece').forEach(el => obs.observe(el));
+})();
+</script>
+</body>
+</html>

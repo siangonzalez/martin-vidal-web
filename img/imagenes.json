@@ -1,0 +1,1165 @@
+{
+ "nota": "Rutas relativas a esta carpeta (web/). alt en español; en equipo falta el nombre de cada persona.",
+ "imagenes": [
+  {
+   "id": "hero-celular-4x5",
+   "seccion": "00-imagen-principal",
+   "orientacion": "hero",
+   "foto_original": "DSC09585",
+   "ancho": 1080,
+   "alto": 1350,
+   "alt": "Salón principal de Martin Vidal en Cedritos: puestos de peluquería, espejo dorado y barbería al fondo bajo un techo blanco iluminado",
+   "equipo": false,
+   "grande": {
+    "avif": "00-imagen-principal/hero-celular-4x5.avif",
+    "webp": "00-imagen-principal/hero-celular-4x5.webp",
+    "jpg": "00-imagen-principal/hero-celular-4x5.jpg"
+   }
+  },
+  {
+   "id": "hero-celular-9x16",
+   "seccion": "00-imagen-principal",
+   "orientacion": "hero",
+   "foto_original": "DSC09585",
+   "ancho": 1080,
+   "alto": 1920,
+   "alt": "Salón principal de Martin Vidal en Cedritos: puestos de peluquería, espejo dorado y barbería al fondo bajo un techo blanco iluminado",
+   "equipo": false,
+   "grande": {
+    "avif": "00-imagen-principal/hero-celular-9x16.avif",
+    "webp": "00-imagen-principal/hero-celular-9x16.webp",
+    "jpg": "00-imagen-principal/hero-celular-9x16.jpg"
+   }
+  },
+  {
+   "id": "hero-escritorio-16x9",
+   "seccion": "00-imagen-principal",
+   "orientacion": "hero",
+   "foto_original": "DSC09703",
+   "ancho": 2560,
+   "alto": 1440,
+   "alt": "Salón principal de Martin Vidal en Cedritos: puestos de peluquería, espejo dorado y barbería al fondo bajo un techo blanco iluminado",
+   "equipo": false,
+   "grande": {
+    "avif": "00-imagen-principal/hero-escritorio-16x9.avif",
+    "webp": "00-imagen-principal/hero-escritorio-16x9.webp",
+    "jpg": "00-imagen-principal/hero-escritorio-16x9.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 675,
+    "avif": "00-imagen-principal/hero-escritorio-16x9-1200.avif",
+    "webp": "00-imagen-principal/hero-escritorio-16x9-1200.webp",
+    "jpg": "00-imagen-principal/hero-escritorio-16x9-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-fachada-h01_09547",
+   "seccion": "A1-fachada",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09547",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Fachada de Martin Vidal Peluquería y Estética en Cedritos, con su aviso azul",
+   "equipo": false,
+   "grande": {
+    "avif": "A1-fachada/martin-vidal-fachada-h01_09547.avif",
+    "webp": "A1-fachada/martin-vidal-fachada-h01_09547.webp",
+    "jpg": "A1-fachada/martin-vidal-fachada-h01_09547.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A1-fachada/martin-vidal-fachada-h01_09547-1200.avif",
+    "webp": "A1-fachada/martin-vidal-fachada-h01_09547-1200.webp",
+    "jpg": "A1-fachada/martin-vidal-fachada-h01_09547-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-fachada-h02_09556",
+   "seccion": "A1-fachada",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09556",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Fachada de Martin Vidal Peluquería y Estética en Cedritos, con su aviso azul",
+   "equipo": false,
+   "grande": {
+    "avif": "A1-fachada/martin-vidal-fachada-h02_09556.avif",
+    "webp": "A1-fachada/martin-vidal-fachada-h02_09556.webp",
+    "jpg": "A1-fachada/martin-vidal-fachada-h02_09556.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A1-fachada/martin-vidal-fachada-h02_09556-1200.avif",
+    "webp": "A1-fachada/martin-vidal-fachada-h02_09556-1200.webp",
+    "jpg": "A1-fachada/martin-vidal-fachada-h02_09556-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-fachada-h03_09544",
+   "seccion": "A1-fachada",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09544",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Fachada de Martin Vidal Peluquería y Estética en Cedritos, con su aviso azul",
+   "equipo": false,
+   "grande": {
+    "avif": "A1-fachada/martin-vidal-fachada-h03_09544.avif",
+    "webp": "A1-fachada/martin-vidal-fachada-h03_09544.webp",
+    "jpg": "A1-fachada/martin-vidal-fachada-h03_09544.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A1-fachada/martin-vidal-fachada-h03_09544-1200.avif",
+    "webp": "A1-fachada/martin-vidal-fachada-h03_09544-1200.webp",
+    "jpg": "A1-fachada/martin-vidal-fachada-h03_09544-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-fachada-v01_09565",
+   "seccion": "A1-fachada",
+   "orientacion": "vertical",
+   "foto_original": "DSC09565",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Fachada de Martin Vidal Peluquería y Estética en Cedritos, con su aviso azul",
+   "equipo": false,
+   "grande": {
+    "avif": "A1-fachada/martin-vidal-fachada-v01_09565.avif",
+    "webp": "A1-fachada/martin-vidal-fachada-v01_09565.webp",
+    "jpg": "A1-fachada/martin-vidal-fachada-v01_09565.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-fachada-v02_09562",
+   "seccion": "A1-fachada",
+   "orientacion": "vertical",
+   "foto_original": "DSC09562",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Fachada de Martin Vidal Peluquería y Estética en Cedritos, con su aviso azul",
+   "equipo": false,
+   "grande": {
+    "avif": "A1-fachada/martin-vidal-fachada-v02_09562.avif",
+    "webp": "A1-fachada/martin-vidal-fachada-v02_09562.webp",
+    "jpg": "A1-fachada/martin-vidal-fachada-v02_09562.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-interior-general-h01_09703",
+   "seccion": "A2-interior-general",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09703",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Salón principal de Martin Vidal, con puestos de peluquería y clientas siendo atendidas",
+   "equipo": false,
+   "grande": {
+    "avif": "A2-interior-general/martin-vidal-interior-general-h01_09703.avif",
+    "webp": "A2-interior-general/martin-vidal-interior-general-h01_09703.webp",
+    "jpg": "A2-interior-general/martin-vidal-interior-general-h01_09703.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A2-interior-general/martin-vidal-interior-general-h01_09703-1200.avif",
+    "webp": "A2-interior-general/martin-vidal-interior-general-h01_09703-1200.webp",
+    "jpg": "A2-interior-general/martin-vidal-interior-general-h01_09703-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-interior-general-h02_09583",
+   "seccion": "A2-interior-general",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09583",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Estilista atendiendo a una clienta en el salón principal",
+   "equipo": false,
+   "grande": {
+    "avif": "A2-interior-general/martin-vidal-interior-general-h02_09583.avif",
+    "webp": "A2-interior-general/martin-vidal-interior-general-h02_09583.webp",
+    "jpg": "A2-interior-general/martin-vidal-interior-general-h02_09583.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A2-interior-general/martin-vidal-interior-general-h02_09583-1200.avif",
+    "webp": "A2-interior-general/martin-vidal-interior-general-h02_09583-1200.webp",
+    "jpg": "A2-interior-general/martin-vidal-interior-general-h02_09583-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-interior-general-h03_09576",
+   "seccion": "A2-interior-general",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09576",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Puestos de peluquería con sillas negras y espejos de doble cara",
+   "equipo": false,
+   "grande": {
+    "avif": "A2-interior-general/martin-vidal-interior-general-h03_09576.avif",
+    "webp": "A2-interior-general/martin-vidal-interior-general-h03_09576.webp",
+    "jpg": "A2-interior-general/martin-vidal-interior-general-h03_09576.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A2-interior-general/martin-vidal-interior-general-h03_09576-1200.avif",
+    "webp": "A2-interior-general/martin-vidal-interior-general-h03_09576-1200.webp",
+    "jpg": "A2-interior-general/martin-vidal-interior-general-h03_09576-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-interior-general-v01_09574",
+   "seccion": "A2-interior-general",
+   "orientacion": "vertical",
+   "foto_original": "DSC09574",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Vista del salón principal de Martin Vidal, con puestos de peluquería a lo largo del pasillo",
+   "equipo": false,
+   "grande": {
+    "avif": "A2-interior-general/martin-vidal-interior-general-v01_09574.avif",
+    "webp": "A2-interior-general/martin-vidal-interior-general-v01_09574.webp",
+    "jpg": "A2-interior-general/martin-vidal-interior-general-v01_09574.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-interior-general-v02_09585",
+   "seccion": "A2-interior-general",
+   "orientacion": "vertical",
+   "foto_original": "DSC09585",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Vista del salón principal de Martin Vidal, con puestos de peluquería a lo largo del pasillo",
+   "equipo": false,
+   "grande": {
+    "avif": "A2-interior-general/martin-vidal-interior-general-v02_09585.avif",
+    "webp": "A2-interior-general/martin-vidal-interior-general-v02_09585.webp",
+    "jpg": "A2-interior-general/martin-vidal-interior-general-v02_09585.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-h01_09655",
+   "seccion": "A3-equipo",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09655",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-h01_09655.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h01_09655.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h01_09655.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A3-equipo/martin-vidal-equipo-h01_09655-1200.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h01_09655-1200.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h01_09655-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-h02_09664",
+   "seccion": "A3-equipo",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09664",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-h02_09664.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h02_09664.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h02_09664.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A3-equipo/martin-vidal-equipo-h02_09664-1200.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h02_09664-1200.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h02_09664-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-h03_09695",
+   "seccion": "A3-equipo",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09695",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-h03_09695.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h03_09695.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h03_09695.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A3-equipo/martin-vidal-equipo-h03_09695-1200.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h03_09695-1200.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h03_09695-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-h04_09709",
+   "seccion": "A3-equipo",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09709",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-h04_09709.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h04_09709.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h04_09709.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A3-equipo/martin-vidal-equipo-h04_09709-1200.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h04_09709-1200.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h04_09709-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-h05_09716",
+   "seccion": "A3-equipo",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09716",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-h05_09716.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h05_09716.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h05_09716.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A3-equipo/martin-vidal-equipo-h05_09716-1200.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-h05_09716-1200.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-h05_09716-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-v01_09657",
+   "seccion": "A3-equipo",
+   "orientacion": "vertical",
+   "foto_original": "DSC09657",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-v01_09657.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-v01_09657.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-v01_09657.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-v02_09663",
+   "seccion": "A3-equipo",
+   "orientacion": "vertical",
+   "foto_original": "DSC09663",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-v02_09663.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-v02_09663.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-v02_09663.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-v03_09693",
+   "seccion": "A3-equipo",
+   "orientacion": "vertical",
+   "foto_original": "DSC09693",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-v03_09693.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-v03_09693.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-v03_09693.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-v04_09706",
+   "seccion": "A3-equipo",
+   "orientacion": "vertical",
+   "foto_original": "DSC09706",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-v04_09706.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-v04_09706.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-v04_09706.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-equipo-v05_09714",
+   "seccion": "A3-equipo",
+   "orientacion": "vertical",
+   "foto_original": "DSC09714",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Integrante del equipo de Martin Vidal en la sede Cedritos",
+   "equipo": true,
+   "grande": {
+    "avif": "A3-equipo/martin-vidal-equipo-v05_09714.avif",
+    "webp": "A3-equipo/martin-vidal-equipo-v05_09714.webp",
+    "jpg": "A3-equipo/martin-vidal-equipo-v05_09714.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-puestos-peluqueria-h01_09577",
+   "seccion": "A4-puestos-peluqueria",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09577",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Puesto de peluquería con silla negra, espejo y mesa de trabajo",
+   "equipo": false,
+   "grande": {
+    "avif": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577.avif",
+    "webp": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577.webp",
+    "jpg": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577-1200.avif",
+    "webp": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577-1200.webp",
+    "jpg": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h01_09577-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-puestos-peluqueria-h02_09581",
+   "seccion": "A4-puestos-peluqueria",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09581",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Puesto de peluquería con silla negra, espejo y mesa de trabajo",
+   "equipo": false,
+   "grande": {
+    "avif": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h02_09581.avif",
+    "webp": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h02_09581.webp",
+    "jpg": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h02_09581.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h02_09581-1200.avif",
+    "webp": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h02_09581-1200.webp",
+    "jpg": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h02_09581-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-puestos-peluqueria-h03_09572",
+   "seccion": "A4-puestos-peluqueria",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09572",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Puesto de peluquería con silla negra, espejo y mesa de trabajo",
+   "equipo": false,
+   "grande": {
+    "avif": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h03_09572.avif",
+    "webp": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h03_09572.webp",
+    "jpg": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h03_09572.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h03_09572-1200.avif",
+    "webp": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h03_09572-1200.webp",
+    "jpg": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-h03_09572-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-puestos-peluqueria-v01_09579",
+   "seccion": "A4-puestos-peluqueria",
+   "orientacion": "vertical",
+   "foto_original": "DSC09579",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Puesto de peluquería con silla negra, espejo y mesa de trabajo",
+   "equipo": false,
+   "grande": {
+    "avif": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-v01_09579.avif",
+    "webp": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-v01_09579.webp",
+    "jpg": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-v01_09579.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-puestos-peluqueria-v02_09580",
+   "seccion": "A4-puestos-peluqueria",
+   "orientacion": "vertical",
+   "foto_original": "DSC09580",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Puesto de peluquería con silla negra, espejo y mesa de trabajo",
+   "equipo": false,
+   "grande": {
+    "avif": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-v02_09580.avif",
+    "webp": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-v02_09580.webp",
+    "jpg": "A4-puestos-peluqueria/martin-vidal-puestos-peluqueria-v02_09580.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-manos-y-pies-h01_09628",
+   "seccion": "A5-manos-y-pies",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09628",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Zona de manos y pies con sillas de spa azules para pedicure",
+   "equipo": false,
+   "grande": {
+    "avif": "A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628.avif",
+    "webp": "A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628.webp",
+    "jpg": "A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628-1200.avif",
+    "webp": "A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628-1200.webp",
+    "jpg": "A5-manos-y-pies/martin-vidal-manos-y-pies-h01_09628-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-manos-y-pies-h02_09642",
+   "seccion": "A5-manos-y-pies",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09642",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Mesa de manicure con exhibidor de esmaltes",
+   "equipo": false,
+   "grande": {
+    "avif": "A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642.avif",
+    "webp": "A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642.webp",
+    "jpg": "A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642-1200.avif",
+    "webp": "A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642-1200.webp",
+    "jpg": "A5-manos-y-pies/martin-vidal-manos-y-pies-h02_09642-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-manos-y-pies-h03_09643",
+   "seccion": "A5-manos-y-pies",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09643",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Mesa de manicure con exhibidor de esmaltes",
+   "equipo": false,
+   "grande": {
+    "avif": "A5-manos-y-pies/martin-vidal-manos-y-pies-h03_09643.avif",
+    "webp": "A5-manos-y-pies/martin-vidal-manos-y-pies-h03_09643.webp",
+    "jpg": "A5-manos-y-pies/martin-vidal-manos-y-pies-h03_09643.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A5-manos-y-pies/martin-vidal-manos-y-pies-h03_09643-1200.avif",
+    "webp": "A5-manos-y-pies/martin-vidal-manos-y-pies-h03_09643-1200.webp",
+    "jpg": "A5-manos-y-pies/martin-vidal-manos-y-pies-h03_09643-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-manos-y-pies-v01_09635",
+   "seccion": "A5-manos-y-pies",
+   "orientacion": "vertical",
+   "foto_original": "DSC09635",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Sillas de spa azules para pedicure",
+   "equipo": false,
+   "grande": {
+    "avif": "A5-manos-y-pies/martin-vidal-manos-y-pies-v01_09635.avif",
+    "webp": "A5-manos-y-pies/martin-vidal-manos-y-pies-v01_09635.webp",
+    "jpg": "A5-manos-y-pies/martin-vidal-manos-y-pies-v01_09635.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-manos-y-pies-v02_09638",
+   "seccion": "A5-manos-y-pies",
+   "orientacion": "vertical",
+   "foto_original": "DSC09638",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Mesa de manicure con exhibidor de esmaltes",
+   "equipo": false,
+   "grande": {
+    "avif": "A5-manos-y-pies/martin-vidal-manos-y-pies-v02_09638.avif",
+    "webp": "A5-manos-y-pies/martin-vidal-manos-y-pies-v02_09638.webp",
+    "jpg": "A5-manos-y-pies/martin-vidal-manos-y-pies-v02_09638.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-manos-y-pies-v03_09627",
+   "seccion": "A5-manos-y-pies",
+   "orientacion": "vertical",
+   "foto_original": "DSC09627",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Sillas de spa azules para pedicure",
+   "equipo": false,
+   "grande": {
+    "avif": "A5-manos-y-pies/martin-vidal-manos-y-pies-v03_09627.avif",
+    "webp": "A5-manos-y-pies/martin-vidal-manos-y-pies-v03_09627.webp",
+    "jpg": "A5-manos-y-pies/martin-vidal-manos-y-pies-v03_09627.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-cabina-estetica-h01_09681",
+   "seccion": "A6-cabina-estetica",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09681",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Cabina de estética facial con camilla y lavamanos",
+   "equipo": false,
+   "grande": {
+    "avif": "A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681.avif",
+    "webp": "A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681.webp",
+    "jpg": "A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681-1200.avif",
+    "webp": "A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681-1200.webp",
+    "jpg": "A6-cabina-estetica/martin-vidal-cabina-estetica-h01_09681-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-cabina-estetica-h02_09682",
+   "seccion": "A6-cabina-estetica",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09682",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Cabina de estética facial con camilla y lavamanos",
+   "equipo": false,
+   "grande": {
+    "avif": "A6-cabina-estetica/martin-vidal-cabina-estetica-h02_09682.avif",
+    "webp": "A6-cabina-estetica/martin-vidal-cabina-estetica-h02_09682.webp",
+    "jpg": "A6-cabina-estetica/martin-vidal-cabina-estetica-h02_09682.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A6-cabina-estetica/martin-vidal-cabina-estetica-h02_09682-1200.avif",
+    "webp": "A6-cabina-estetica/martin-vidal-cabina-estetica-h02_09682-1200.webp",
+    "jpg": "A6-cabina-estetica/martin-vidal-cabina-estetica-h02_09682-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-cabina-estetica-h03_09683",
+   "seccion": "A6-cabina-estetica",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09683",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Cabina de estética facial con camilla y lavamanos",
+   "equipo": false,
+   "grande": {
+    "avif": "A6-cabina-estetica/martin-vidal-cabina-estetica-h03_09683.avif",
+    "webp": "A6-cabina-estetica/martin-vidal-cabina-estetica-h03_09683.webp",
+    "jpg": "A6-cabina-estetica/martin-vidal-cabina-estetica-h03_09683.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A6-cabina-estetica/martin-vidal-cabina-estetica-h03_09683-1200.avif",
+    "webp": "A6-cabina-estetica/martin-vidal-cabina-estetica-h03_09683-1200.webp",
+    "jpg": "A6-cabina-estetica/martin-vidal-cabina-estetica-h03_09683-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-cabina-estetica-v01_09680",
+   "seccion": "A6-cabina-estetica",
+   "orientacion": "vertical",
+   "foto_original": "DSC09680",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Cabina de estética facial con camilla y lavamanos",
+   "equipo": false,
+   "grande": {
+    "avif": "A6-cabina-estetica/martin-vidal-cabina-estetica-v01_09680.avif",
+    "webp": "A6-cabina-estetica/martin-vidal-cabina-estetica-v01_09680.webp",
+    "jpg": "A6-cabina-estetica/martin-vidal-cabina-estetica-v01_09680.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-masajes-h01_09676",
+   "seccion": "A7-masajes",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09676",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Cabina de masajes con camilla y luz cálida",
+   "equipo": false,
+   "grande": {
+    "avif": "A7-masajes/martin-vidal-masajes-h01_09676.avif",
+    "webp": "A7-masajes/martin-vidal-masajes-h01_09676.webp",
+    "jpg": "A7-masajes/martin-vidal-masajes-h01_09676.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A7-masajes/martin-vidal-masajes-h01_09676-1200.avif",
+    "webp": "A7-masajes/martin-vidal-masajes-h01_09676-1200.webp",
+    "jpg": "A7-masajes/martin-vidal-masajes-h01_09676-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-masajes-h02_09689",
+   "seccion": "A7-masajes",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09689",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Cabina de masajes con camilla y luz cálida",
+   "equipo": false,
+   "grande": {
+    "avif": "A7-masajes/martin-vidal-masajes-h02_09689.avif",
+    "webp": "A7-masajes/martin-vidal-masajes-h02_09689.webp",
+    "jpg": "A7-masajes/martin-vidal-masajes-h02_09689.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A7-masajes/martin-vidal-masajes-h02_09689-1200.avif",
+    "webp": "A7-masajes/martin-vidal-masajes-h02_09689-1200.webp",
+    "jpg": "A7-masajes/martin-vidal-masajes-h02_09689-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-masajes-h03_09677",
+   "seccion": "A7-masajes",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09677",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Cabina de masajes con camilla y luz cálida",
+   "equipo": false,
+   "grande": {
+    "avif": "A7-masajes/martin-vidal-masajes-h03_09677.avif",
+    "webp": "A7-masajes/martin-vidal-masajes-h03_09677.webp",
+    "jpg": "A7-masajes/martin-vidal-masajes-h03_09677.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "A7-masajes/martin-vidal-masajes-h03_09677-1200.avif",
+    "webp": "A7-masajes/martin-vidal-masajes-h03_09677-1200.webp",
+    "jpg": "A7-masajes/martin-vidal-masajes-h03_09677-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-masajes-v01_09673",
+   "seccion": "A7-masajes",
+   "orientacion": "vertical",
+   "foto_original": "DSC09673",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Cabina de masajes con camilla y luz cálida",
+   "equipo": false,
+   "grande": {
+    "avif": "A7-masajes/martin-vidal-masajes-v01_09673.avif",
+    "webp": "A7-masajes/martin-vidal-masajes-v01_09673.webp",
+    "jpg": "A7-masajes/martin-vidal-masajes-v01_09673.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-masajes-v02_09686",
+   "seccion": "A7-masajes",
+   "orientacion": "vertical",
+   "foto_original": "DSC09686",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Cabina de masajes con camilla y luz cálida",
+   "equipo": false,
+   "grande": {
+    "avif": "A7-masajes/martin-vidal-masajes-v02_09686.avif",
+    "webp": "A7-masajes/martin-vidal-masajes-v02_09686.webp",
+    "jpg": "A7-masajes/martin-vidal-masajes-v02_09686.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-barberia-h01_09613",
+   "seccion": "B-barberia",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09613",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Barbería de Martin Vidal con sillas clásicas de barbero y espejos",
+   "equipo": false,
+   "grande": {
+    "avif": "B-barberia/martin-vidal-barberia-h01_09613.avif",
+    "webp": "B-barberia/martin-vidal-barberia-h01_09613.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-h01_09613.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-barberia/martin-vidal-barberia-h01_09613-1200.avif",
+    "webp": "B-barberia/martin-vidal-barberia-h01_09613-1200.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-h01_09613-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-barberia-h02_09610",
+   "seccion": "B-barberia",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09610",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Barbería de Martin Vidal con sillas clásicas de barbero junto a la nevera de cerveza Mítica",
+   "equipo": false,
+   "grande": {
+    "avif": "B-barberia/martin-vidal-barberia-h02_09610.avif",
+    "webp": "B-barberia/martin-vidal-barberia-h02_09610.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-h02_09610.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-barberia/martin-vidal-barberia-h02_09610-1200.avif",
+    "webp": "B-barberia/martin-vidal-barberia-h02_09610-1200.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-h02_09610-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-barberia-h03_09620",
+   "seccion": "B-barberia",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09620",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Barbería de Martin Vidal con sillas clásicas de barbero y espejos",
+   "equipo": false,
+   "grande": {
+    "avif": "B-barberia/martin-vidal-barberia-h03_09620.avif",
+    "webp": "B-barberia/martin-vidal-barberia-h03_09620.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-h03_09620.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-barberia/martin-vidal-barberia-h03_09620-1200.avif",
+    "webp": "B-barberia/martin-vidal-barberia-h03_09620-1200.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-h03_09620-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-barberia-h04_09596",
+   "seccion": "B-barberia",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09596",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Barbería de Martin Vidal con sillas clásicas de barbero y espejos",
+   "equipo": false,
+   "grande": {
+    "avif": "B-barberia/martin-vidal-barberia-h04_09596.avif",
+    "webp": "B-barberia/martin-vidal-barberia-h04_09596.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-h04_09596.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-barberia/martin-vidal-barberia-h04_09596-1200.avif",
+    "webp": "B-barberia/martin-vidal-barberia-h04_09596-1200.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-h04_09596-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-barberia-v01_09608",
+   "seccion": "B-barberia",
+   "orientacion": "vertical",
+   "foto_original": "DSC09608",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Barbería de Martin Vidal con sillas clásicas de barbero y espejos",
+   "equipo": false,
+   "grande": {
+    "avif": "B-barberia/martin-vidal-barberia-v01_09608.avif",
+    "webp": "B-barberia/martin-vidal-barberia-v01_09608.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-v01_09608.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-barberia-v02_09594",
+   "seccion": "B-barberia",
+   "orientacion": "vertical",
+   "foto_original": "DSC09594",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Barbería de Martin Vidal con sillas clásicas de barbero y espejos",
+   "equipo": false,
+   "grande": {
+    "avif": "B-barberia/martin-vidal-barberia-v02_09594.avif",
+    "webp": "B-barberia/martin-vidal-barberia-v02_09594.webp",
+    "jpg": "B-barberia/martin-vidal-barberia-v02_09594.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-parqueadero-h01_09550",
+   "seccion": "B-parqueadero",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09550",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Entrada del edificio de Martin Vidal en Cedritos, con acceso al parqueadero",
+   "equipo": false,
+   "grande": {
+    "avif": "B-parqueadero/martin-vidal-parqueadero-h01_09550.avif",
+    "webp": "B-parqueadero/martin-vidal-parqueadero-h01_09550.webp",
+    "jpg": "B-parqueadero/martin-vidal-parqueadero-h01_09550.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-parqueadero/martin-vidal-parqueadero-h01_09550-1200.avif",
+    "webp": "B-parqueadero/martin-vidal-parqueadero-h01_09550-1200.webp",
+    "jpg": "B-parqueadero/martin-vidal-parqueadero-h01_09550-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-parqueadero-h02_09553",
+   "seccion": "B-parqueadero",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09553",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Entrada del edificio de Martin Vidal en Cedritos, con acceso al parqueadero",
+   "equipo": false,
+   "grande": {
+    "avif": "B-parqueadero/martin-vidal-parqueadero-h02_09553.avif",
+    "webp": "B-parqueadero/martin-vidal-parqueadero-h02_09553.webp",
+    "jpg": "B-parqueadero/martin-vidal-parqueadero-h02_09553.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-parqueadero/martin-vidal-parqueadero-h02_09553-1200.avif",
+    "webp": "B-parqueadero/martin-vidal-parqueadero-h02_09553-1200.webp",
+    "jpg": "B-parqueadero/martin-vidal-parqueadero-h02_09553-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-parqueadero-v01_09568",
+   "seccion": "B-parqueadero",
+   "orientacion": "vertical",
+   "foto_original": "DSC09568",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Entrada del edificio de Martin Vidal en Cedritos, con acceso al parqueadero",
+   "equipo": false,
+   "grande": {
+    "avif": "B-parqueadero/martin-vidal-parqueadero-v01_09568.avif",
+    "webp": "B-parqueadero/martin-vidal-parqueadero-v01_09568.webp",
+    "jpg": "B-parqueadero/martin-vidal-parqueadero-v01_09568.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-profesionales-trabajando-h01_09704",
+   "seccion": "B-profesionales-trabajando",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09704",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Estilistas trabajando en el salón principal de Martin Vidal",
+   "equipo": false,
+   "grande": {
+    "avif": "B-profesionales-trabajando/martin-vidal-profesionales-trabajando-h01_09704.avif",
+    "webp": "B-profesionales-trabajando/martin-vidal-profesionales-trabajando-h01_09704.webp",
+    "jpg": "B-profesionales-trabajando/martin-vidal-profesionales-trabajando-h01_09704.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-profesionales-trabajando/martin-vidal-profesionales-trabajando-h01_09704-1200.avif",
+    "webp": "B-profesionales-trabajando/martin-vidal-profesionales-trabajando-h01_09704-1200.webp",
+    "jpg": "B-profesionales-trabajando/martin-vidal-profesionales-trabajando-h01_09704-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-profesionales-trabajando-v01_09584",
+   "seccion": "B-profesionales-trabajando",
+   "orientacion": "vertical",
+   "foto_original": "DSC09584",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Estilista trabajando con una clienta en el salón principal",
+   "equipo": false,
+   "grande": {
+    "avif": "B-profesionales-trabajando/martin-vidal-profesionales-trabajando-v01_09584.avif",
+    "webp": "B-profesionales-trabajando/martin-vidal-profesionales-trabajando-v01_09584.webp",
+    "jpg": "B-profesionales-trabajando/martin-vidal-profesionales-trabajando-v01_09584.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-sala-espera-h01_09645",
+   "seccion": "B-sala-espera",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09645",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Sala de espera con sillas tapizadas y mesa de revistas",
+   "equipo": false,
+   "grande": {
+    "avif": "B-sala-espera/martin-vidal-sala-espera-h01_09645.avif",
+    "webp": "B-sala-espera/martin-vidal-sala-espera-h01_09645.webp",
+    "jpg": "B-sala-espera/martin-vidal-sala-espera-h01_09645.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-sala-espera/martin-vidal-sala-espera-h01_09645-1200.avif",
+    "webp": "B-sala-espera/martin-vidal-sala-espera-h01_09645-1200.webp",
+    "jpg": "B-sala-espera/martin-vidal-sala-espera-h01_09645-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-sala-espera-v01_09647",
+   "seccion": "B-sala-espera",
+   "orientacion": "vertical",
+   "foto_original": "DSC09647",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Sala de espera con sillas tapizadas y mesa de revistas",
+   "equipo": false,
+   "grande": {
+    "avif": "B-sala-espera/martin-vidal-sala-espera-v01_09647.avif",
+    "webp": "B-sala-espera/martin-vidal-sala-espera-v01_09647.webp",
+    "jpg": "B-sala-espera/martin-vidal-sala-espera-v01_09647.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-zona-lavado-h01_09588",
+   "seccion": "B-zona-lavado",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09588",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Zona de lavado con sillas lavacabezas negras",
+   "equipo": false,
+   "grande": {
+    "avif": "B-zona-lavado/martin-vidal-zona-lavado-h01_09588.avif",
+    "webp": "B-zona-lavado/martin-vidal-zona-lavado-h01_09588.webp",
+    "jpg": "B-zona-lavado/martin-vidal-zona-lavado-h01_09588.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-zona-lavado/martin-vidal-zona-lavado-h01_09588-1200.avif",
+    "webp": "B-zona-lavado/martin-vidal-zona-lavado-h01_09588-1200.webp",
+    "jpg": "B-zona-lavado/martin-vidal-zona-lavado-h01_09588-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-zona-lavado-h02_09601",
+   "seccion": "B-zona-lavado",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09601",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Zona de lavado con sillas lavacabezas negras",
+   "equipo": false,
+   "grande": {
+    "avif": "B-zona-lavado/martin-vidal-zona-lavado-h02_09601.avif",
+    "webp": "B-zona-lavado/martin-vidal-zona-lavado-h02_09601.webp",
+    "jpg": "B-zona-lavado/martin-vidal-zona-lavado-h02_09601.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-zona-lavado/martin-vidal-zona-lavado-h02_09601-1200.avif",
+    "webp": "B-zona-lavado/martin-vidal-zona-lavado-h02_09601-1200.webp",
+    "jpg": "B-zona-lavado/martin-vidal-zona-lavado-h02_09601-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-zona-lavado-h03_09589",
+   "seccion": "B-zona-lavado",
+   "orientacion": "horizontal",
+   "foto_original": "DSC09589",
+   "ancho": 2400,
+   "alto": 1600,
+   "alt": "Zona de lavado con sillas lavacabezas negras",
+   "equipo": false,
+   "grande": {
+    "avif": "B-zona-lavado/martin-vidal-zona-lavado-h03_09589.avif",
+    "webp": "B-zona-lavado/martin-vidal-zona-lavado-h03_09589.webp",
+    "jpg": "B-zona-lavado/martin-vidal-zona-lavado-h03_09589.jpg"
+   },
+   "celular": {
+    "ancho": 1200,
+    "alto": 800,
+    "avif": "B-zona-lavado/martin-vidal-zona-lavado-h03_09589-1200.avif",
+    "webp": "B-zona-lavado/martin-vidal-zona-lavado-h03_09589-1200.webp",
+    "jpg": "B-zona-lavado/martin-vidal-zona-lavado-h03_09589-1200.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-zona-lavado-v01_09597",
+   "seccion": "B-zona-lavado",
+   "orientacion": "vertical",
+   "foto_original": "DSC09597",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Zona de lavado con sillas lavacabezas negras",
+   "equipo": false,
+   "grande": {
+    "avif": "B-zona-lavado/martin-vidal-zona-lavado-v01_09597.avif",
+    "webp": "B-zona-lavado/martin-vidal-zona-lavado-v01_09597.webp",
+    "jpg": "B-zona-lavado/martin-vidal-zona-lavado-v01_09597.jpg"
+   }
+  },
+  {
+   "id": "martin-vidal-zona-lavado-v02_09591",
+   "seccion": "B-zona-lavado",
+   "orientacion": "vertical",
+   "foto_original": "DSC09591",
+   "ancho": 1200,
+   "alto": 1800,
+   "alt": "Zona de lavado con sillas lavacabezas negras",
+   "equipo": false,
+   "grande": {
+    "avif": "B-zona-lavado/martin-vidal-zona-lavado-v02_09591.avif",
+    "webp": "B-zona-lavado/martin-vidal-zona-lavado-v02_09591.webp",
+    "jpg": "B-zona-lavado/martin-vidal-zona-lavado-v02_09591.jpg"
+   }
+  }
+ ]
+}
