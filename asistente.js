@@ -369,6 +369,8 @@
     const a = caja.querySelector('a');
     a.href = enlaceWhatsApp();
     a.addEventListener('click', async () => {
+      // primero deja que el enlace abra WhatsApp; si se quita del DOM durante el clic, el navegador cancela la apertura
+      await espera(0);
       quitarOpciones();
       yo('Enviar por WhatsApp');
       ocupado = true;
